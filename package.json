@@ -17,19 +17,19 @@
     "verify": "pnpm run typecheck && pnpm run lint && pnpm run build && pnpm run budget"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.4.4",
-    "tailwindcss": "^4.3.3",
-    "three": "^0.186.1"
+    "@astrojs/sitemap": "^3.7.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.13",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.187.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "^2.6.4",
-    "@cloudflare/workers-types": "^5.20261029.1",
-    "@lhci/cli": "^0.15.1",
-    "@types/three": "^0.186.0",
+    "@biomejs/biome": "^2.6.9",
+    "@cloudflare/workers-types": "^5.20261128.1",
+    "@lhci/cli": "^0.16.1",
+    "@types/three": "^0.187.0",
     "typescript": "^6.0.3",
-    "wrangler": "^4.156.0"
+    "wrangler": "^4.169.0"
   }
 }
