@@ -40,7 +40,7 @@ export const ABOUT = {
   body: 'I’ve spent years on the building side of those handoffs: agency client work, in-house maintenance cycles, internal frameworks, and a year teaching developers how to structure work they hadn’t met yet. That background means I can read an engineering estimate, ask the question that surfaces the hidden dependency, and explain the answer to a marketing stakeholder without either side losing the thread.',
   facts: [
     { label: 'Based in', value: SITE.location },
-    { label: 'Currently', value: 'Web Developer Lead' },
+    { label: 'Currently', value: 'Web Specialist' },
     { label: 'Professionally in web since', value: '2017' },
   ],
 } as const;
