@@ -15,6 +15,7 @@ All notable changes to this site are recorded here. The format follows
 - Deadwax links to its live demo, so every Work card now opens a live project
 - The hero is shorter, so the welcome drift ends as the quote finishes
 - The current role reads Web Specialist, after a promotion at Lyons Presentations Group
+- Skills regrouped to add digital marketing, with frontend and backend merged into web development
 
 ### Fixed
 

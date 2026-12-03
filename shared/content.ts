@@ -121,6 +121,16 @@ export const SKILL_GROUPS = [
     ],
   },
   {
+    title: 'Digital marketing',
+    items: [
+      'PPC and paid search campaigns',
+      'Organic and technical SEO',
+      'Answer engine optimisation (AEO)',
+      'Generative engine optimisation (GEO)',
+      'Analytics, conversion tracking and attribution',
+    ],
+  },
+  {
     title: 'Engineering practice',
     items: [
       'Peer code review and pull request workflow',
@@ -131,21 +141,13 @@ export const SKILL_GROUPS = [
     ],
   },
   {
-    title: 'Frontend architecture',
+    title: 'Web development',
     items: [
       'SPA, SSR and static site generation',
-      'Component-driven architecture',
-      'Responsive design systems',
-      'SEO, Core Web Vitals and performance budgets',
-      'Unidirectional data flow (Flux)',
-    ],
-  },
-  {
-    title: 'Backend & data',
-    items: [
-      'RESTful API design',
+      'Component-driven, responsive design systems',
+      'Core Web Vitals and performance budgets',
+      'RESTful APIs and SQL or NoSQL data modelling',
       'Authentication, sessions and access control',
-      'SQL and NoSQL data modelling',
       'Serverless and edge runtimes',
     ],
   },
